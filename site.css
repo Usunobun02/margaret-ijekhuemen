@@ -273,3 +273,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   .track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}
   *{transition:none!important}
 }
+
+.btn.soft{border:1.5px solid var(--brand);color:var(--brand-deep);background:var(--paper)}
+.btn.soft:hover{background:var(--tint)}
+.btn svg{width:16px;height:16px}
+.psum{margin-top:4px}
+.psum summary{cursor:pointer;font-weight:700;color:var(--brand-deep)}
+.psum ul{margin-top:10px;padding-left:20px;list-style:disc;display:flex;flex-direction:column;gap:6px;color:var(--ink-soft)}
+.earlier li .sub2{flex-basis:100%;font-size:.9rem;color:var(--ink-muted)}
+a.copybtn{text-decoration:none}
